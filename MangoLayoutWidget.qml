@@ -3,6 +3,7 @@ import Quickshell.Io
 import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 import "LayoutPreviewData.js" as LayoutPreviewData
 
 PluginComponent {
@@ -456,7 +457,7 @@ PluginComponent {
                         anchors.centerIn: parent
                         spacing: Theme.spacingXS
 
-                        DankIcon {
+                        DIcon {
                             name: root.currentLayoutIcon
                             size: Theme.iconSize - 2
                             color: Theme.primary
@@ -498,7 +499,7 @@ PluginComponent {
                     }
                 }
 
-                DankFlickable {
+                DFlickable {
                     width: parent.width
                     // Size to the actual grid content so the popout (which auto-grows to
                     // its content's implicitHeight, see PluginPopout.qml) shows every
