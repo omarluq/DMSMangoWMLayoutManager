@@ -1,6 +1,7 @@
 import QtQuick
 import qs.Common
 import qs.Widgets
+import qs.DCommon.Widgets
 
 Item {
     id: root
@@ -56,7 +57,7 @@ Item {
         anchors.centerIn: parent
         spacing: Theme.spacingXS
 
-        DankIcon {
+        DIcon {
             name: root.iconName
             size: Theme.iconSize - 6
             color: root.available ? Theme.primary : Theme.surfaceVariantText
@@ -78,7 +79,7 @@ Item {
         anchors.centerIn: parent
         spacing: Theme.spacingXS
 
-        DankIcon {
+        DIcon {
             name: root.iconName
             size: Theme.iconSize - 6
             color: root.available ? Theme.primary : Theme.surfaceVariantText

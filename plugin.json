@@ -9,7 +9,7 @@
 	"component": "./MangoLayoutWidget.qml",
 	"settings": "./MangoLayoutSettings.qml",
 	"icon": "grid_view",
-	"requires_dms": ">=1.2.0",
+	"requires_dms": ">=2.0.0",
 	"requires": ["mmsg"],
 	"permissions": ["process", "settings_read", "settings_write"]
 }
